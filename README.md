@@ -22,9 +22,9 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 09 | NoScope: Finding RCE | Red | Medium | CVE | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/NoScope_Finding_RCE.md) | 
 | 010 | n8n: CVE-2025-68613 | Red | Easy | CVE | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/n8n_CVE-2025-68613.md) | 
 | 011 | AD: BadSuccessor | Red | Medium | Active Directory | 2026-11-29 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/AD_BadSuccessor.md) | 
-| 012 | Shodan.io | Red | Easy | OSINT | 2026-11-30 | [View Note](url) | 
-| 013 | - | - | - | - | - | [View Note](url) | 
-| 013 | - | - | - | - | - | [View Note](url) | 
+| 012 | Shodan.io | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
+| 013 | Bolt | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
+| 014 | The Hacker Methodology | Red | Easy |  | 2026-11-30 | [View Note](url) | 
 | 013 | - | - | - | - | - | [View Note](url) | 
 
 ## Completed Challenges Tracker
