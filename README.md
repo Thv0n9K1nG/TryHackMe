@@ -24,9 +24,12 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 011 | Shodan.io | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
 | 012 | Bolt | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
 | 013 | The Hacker Methodology | Red | Easy | Method | 2026-12-01 | [View Note](./Walkthroughs/Miscellaneous/The_Hacker_Methodology.md) | 
-| 014 | AD: BadSuccessor | Red | Medium | Active Directory | 2026-11-29 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/AD_BadSuccessor.md) | 
+| 014 | CVE-2026-46300: Fragnesia | Red | Easy | Linux, PrivEsc | 2026-12-01 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/CVE-2026-46300_Fragnesia.md) |
 | 015 | - | - | - | - | - | [View Note](url) | 
-| 013 | - | - | - | - | - | [View Note](url) | 
+| 016 | AD: BadSuccessor | Red | Medium | Active Directory | 2026-11-29 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/AD_BadSuccessor.md) | 
+| 017 | CVE-2026-42945: Nginx Rift | Red | Easy |  | - | [View Note](url) | 
+| 018 | - | - | - | - | - | [View Note](url) | 
+
 
 ## Completed Challenges Tracker
 
