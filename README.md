@@ -21,10 +21,11 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 08 | Basic Vulnerability Identification Techniques | Red | Easy | Vuln Identifying | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/Basic_Vulnerability_Identification_Techniques.md) | 
 | 09 | NoScope: Finding RCE | Red | Medium | CVE | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/NoScope_Finding_RCE.md) | 
 | 010 | n8n: CVE-2025-68613 | Red | Easy | CVE | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/n8n_CVE-2025-68613.md) | 
-| 011 | AD: BadSuccessor | Red | Medium | Active Directory | 2026-11-29 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/AD_BadSuccessor.md) | 
-| 012 | Shodan.io | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
-| 013 | Bolt | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
-| 014 | The Hacker Methodology | Red | Easy |  | 2026-11-30 | [View Note](url) | 
+| 011 | Shodan.io | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
+| 012 | Bolt | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
+| 013 | The Hacker Methodology | Red | Easy | Method | 2026-12-01 | [View Note](./Walkthroughs/Miscellaneous/The_Hacker_Methodology.md) | 
+| 014 | AD: BadSuccessor | Red | Medium | Active Directory | 2026-11-29 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/AD_BadSuccessor.md) | 
+| 015 | - | - | - | - | - | [View Note](url) | 
 | 013 | - | - | - | - | - | [View Note](url) | 
 
 ## Completed Challenges Tracker
@@ -37,6 +38,13 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 04 | - | - | - | - | - | [View Note](url) | 
 
 *(Status Legend: `Walkthrough` = Guided learning room | `Challenge` = CTF-style box)*
+
+## Advent of Cyber 2026
+
+| Day # | Room Name | Type | Difficulty | Focus / Tags | Completetion Date | Write-up |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | - | - | - | - | - | [View Note](url) |
+| 02 | - | - | - | - | - | [View Note](url) |
 
 ---
 
