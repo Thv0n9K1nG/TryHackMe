@@ -28,8 +28,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 015 | CVE-2026-42945: Nginx Rift | Red | Easy | Heap overflow, RCE | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/CVE-2026-42945_Nginx_Rift.md) | 
 | 016 | AD: BadSuccessor | Red | Medium | Active Directory | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/AD_BadSuccessor.md) | 
 | 017 | Phishing Basics | Red | Easy | Phishing | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Phishing_Basics.md) | 
-| 018 | - | - | - | - | - | [View Note](url) | 
-
+| 018 | Introduction to Wordlists | Red | Easy | Bruteforce | 2026-12-04 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Introduction_to_Wordlists.md) | 
 
 ## Completed Challenges Tracker
 
@@ -47,7 +46,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | Day # | Room Name | Type | Difficulty | Focus / Tags | Completetion Date | Write-up |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Who's Home? | Blue | Easy | Forensics | 2026-12-02 | [View Note](url) |
-| 02 | - | - | - | - | - | [View Note](url) |
+| 02 | Key Under the Mat | - | - | - | - | [View Note](url) |
 | 03 | - | - | - | - | - | [View Note](url) |
 
 ---
