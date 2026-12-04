@@ -20,15 +20,16 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 07 | Vulnerability Scanning Tools | Red | Medium | Scanning Tools | 2026-11-27 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/Vulnerability_Scanning_Tools.md) | 
 | 08 | Basic Vulnerability Identification Techniques | Red | Easy | Vuln Identifying | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/Basic_Vulnerability_Identification_Techniques.md) | 
 | 09 | NoScope: Finding RCE | Red | Medium | CVE | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/NoScope_Finding_RCE.md) | 
-| 010 | n8n: CVE-2025-68613 | Red | Easy | CVE | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/n8n_CVE-2025-68613.md) | 
-| 011 | Shodan.io | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
-| 012 | Bolt | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
-| 013 | The Hacker Methodology | Red | Easy | Method | 2026-12-01 | [View Note](./Walkthroughs/Miscellaneous/The_Hacker_Methodology.md) | 
-| 014 | CVE-2026-46300: Fragnesia | Red | Easy | Linux, LPE | 2026-12-01 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/CVE-2026-46300_Fragnesia.md) |
-| 015 | CVE-2026-42945: Nginx Rift | Red | Easy | Heap overflow, RCE | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/CVE-2026-42945_Nginx_Rift.md) | 
-| 016 | AD: BadSuccessor | Red | Medium | Active Directory | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/AD_BadSuccessor.md) | 
-| 017 | Phishing Basics | Red | Easy | Phishing | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Phishing_Basics.md) | 
-| 018 | Introduction to Wordlists | Red | Easy | Bruteforce | 2026-12-04 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Introduction_to_Wordlists.md) | 
+| 10 | n8n: CVE-2025-68613 | Red | Easy | CVE | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/n8n_CVE-2025-68613.md) | 
+| 11 | Shodan.io | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
+| 12 | Bolt | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
+| 13 | The Hacker Methodology | Red | Easy | Method | 2026-1201 | [View Note](./Walkthroughs/Miscellaneous/The_Hacker_Methodology.md) | 
+| 14 | CVE-2026-46300: Fragnesia | Red | Easy | Linux, LPE | 2026-12-01 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/CVE-2026-46300_Fragnesia.md) |
+| 15 | CVE-2026-42945: Nginx Rift | Red | Easy | Heap overflow, RCE | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/CVE-2026-42945_Nginx_Rift.md) | 
+| 16 | AD: BadSuccessor | Red | Medium | Active Directory | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/AD_BadSuccessor.md) | 
+| 17 | Phishing Basics | Red | Easy | Phishing | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Phishing_Basics.md) | 
+| 18 | Introduction to Wordlists | Red | Easy | OSINT, Bruteforce | 2026-12-04 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Introduction_to_Wordlists.md) | 
+| 19 | Password Cracking | Red | Easy | Passwd Crack, Hashcat, John | 2026-12-04 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Password_Cracking.md)
 
 ## Completed Challenges Tracker
 
