@@ -387,7 +387,7 @@ Great job completing **Introduction to Wordlists**! Over the course of this room
 
 By tailoring our wordlists to the target and keeping them clean, we improve efficiency and success rates when conducting enumeration or password-cracking tasks. Remember that these techniques should always be used responsibly and only against systems we're authorised to test. We can continue practising these skills in other rooms and experiment with additional tools and sources to further sharpen our custom-wordlist workflow.
 
-## Task 8. Conclusion
+## Task 7. Conclusion
 
 Great job completing **Introduction to Wordlists**! Over the course of this room, we:
 
