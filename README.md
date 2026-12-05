@@ -38,7 +38,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 01 | *Example: Vulnversity* | Blue | Easy | Recon, PrivEsc | YYYY-MM-DD | [View Note](./path/to/file.md) |
 | 02 | Recruit | Red | Medium | Web Exploitation | 2026-11-19 | [View Note](./Challenges/Recruit.md) | 
 | 03 | Support | Red | Medium | LFI, Auth Bypass, Cmd injection | 2026-11-25 | [View Note](.Challenges\Support.md) | 
-| 04 | - | - | - | - | - | [View Note](url) | 
+| 04 | Checkmate | Red | Easy |  | - | [View Note](url) | 
 
 *(Status Legend: `Walkthrough` = Guided learning room | `Challenge` = CTF-style box)*
 

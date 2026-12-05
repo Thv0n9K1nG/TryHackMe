@@ -397,7 +397,7 @@ Great job completing **Introduction to Wordlists**! Over the course of this room
 - Generated pattern-based passwords with **crunch**, merged multiple username formats, and prepared clean `words_clean.txt`, `users.txt`, and `pass_helios.txt` files.
 - Used **ffuf** to discover hidden directories on the target website and employed **Hydra** to brute-force the login form using our custom lists.
 
-By tailoring our wordlists to the target and keeping them clean, we improve efficiency and success rates when conducting enumeration or password-cracking tasks. Remember that these techniques should always be used responsibly and only against systems we're authorised to test. We can continue practising these skills in other rooms and experiment with additional tools and sources to further sharpen our custom-wordlist workflow.
+By tailoring our wordlists to the target and keeping them clean, we improve efficiency and successss rates when conducting enumeration or password-cracking tasks. Remember that these techniques should always be used responsibly and only against systems we're authorised to test. We can continue practising these skills in other rooms and experiment with additional tools and sources to further sharpen our custom-wordlist workflow.
 
 ### Questions
 
