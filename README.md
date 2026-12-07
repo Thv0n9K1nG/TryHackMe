@@ -30,6 +30,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 17 | Phishing Basics | Red | Easy | Phishing | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Phishing_Basics.md) | 
 | 18 | Introduction to Wordlists | Red | Easy | OSINT, Bruteforce | 2026-12-04 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Introduction_to_Wordlists.md) | 
 | 19 | Password Cracking | Red | Easy | Passwd Crack, Hashcat, John | 2026-12-04 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Password_Cracking.md)
+| 20 | Metasploit: The Basics | Red | Medium | Metasploit | 2026-12-07 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Metasploit_The_Basics.md) |
 
 ## Completed Challenges Tracker
 
