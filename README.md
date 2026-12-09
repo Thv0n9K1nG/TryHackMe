@@ -32,6 +32,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 19 | Password Cracking | Red | Easy | Passwd Crack, Hashcat, John | 2026-12-04 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE11_Password_Attacks/Password_Cracking.md)
 | 20 | Metasploit: The Basics | Red | Medium | Metasploit | 2026-12-07 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Metasploit_The_Basics.md) |
 | 21 | Metasploit: Scanning and Exploitation | Red | Medium | Metasploit | 2026-12-08 | [View Note]() |
+| 22 | Metasploit: Post-Exploitation | Red | Medium | Metasploit | 2026-12-09 | [View Note]() | 
 
 ## Completed Challenges Tracker
 
