@@ -35,7 +35,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 22 | Metasploit: Post-Exploitation | Red | Medium | Metasploit | 2026-12-09 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Metasploit_Post-Exploitation.md) | 
 | 23 | Metasploit: Payload Generation | Red | Medium | Metasploit | 2026-12-10 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Metasploit_Payload_Generation.md) |
 | 24 | Exploitation and Weaponisation | Red | Easy | Weaponise | 2026-12-12 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Exploitation_and_Weaponisation.md) |
-| 25 | Shells & Listeners Fundamentals | Red | Medium | Shell | 2026-12-13 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Shells_&_Listeners_Fundamentals.md)
+| 25 | Shells & Listeners Fundamentals | Red | Medium | Shell | 2026-12-15 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Shells_&_Listeners_Fundamentals.md)
 
 ## Completed Challenges Tracker
 
@@ -45,6 +45,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 02 | Recruit | Red | Medium | Web Exploitation | 2026-11-19 | [View Note](./Challenges/Recruit.md) | 
 | 03 | Support | Red | Medium | LFI, Auth Bypass, Cmd injection | 2026-11-25 | [View Note](.Challenges\Support.md) | 
 | 04 | Checkmate | Red | Easy | Bruteforce | 2026-12-05 | [View Note](./Challenges/Checkmate.md) | 
+| 06 | Warzone 2 | Blue | Medium | | 
 
 *(Status Legend: `Walkthrough` = Guided learning room | `Challenge` = CTF-style box)*
 
