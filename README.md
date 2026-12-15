@@ -35,7 +35,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 22 | Metasploit: Post-Exploitation | Red | Medium | Metasploit | 2026-12-09 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Metasploit_Post-Exploitation.md) | 
 | 23 | Metasploit: Payload Generation | Red | Medium | Metasploit | 2026-12-10 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Metasploit_Payload_Generation.md) |
 | 24 | Exploitation and Weaponisation | Red | Easy | Weaponise | 2026-12-12 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Exploitation_and_Weaponisation.md) |
-| 25 | Shells & Listeners Fundamentals | Red | Medium | Shell | 2026-12-13 | [View Note]()
+| 25 | Shells & Listeners Fundamentals | Red | Medium | Shell | 2026-12-13 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Shells_&_Listeners_Fundamentals.md)
 
 ## Completed Challenges Tracker
 
