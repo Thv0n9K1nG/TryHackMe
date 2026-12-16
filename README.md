@@ -21,9 +21,9 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 08 | Basic Vulnerability Identification Techniques | Red | Easy | Vuln Identifying | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/Basic_Vulnerability_Identification_Techniques.md) | 
 | 09 | NoScope: Finding RCE | Red | Medium | CVE | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/NoScope_Finding_RCE.md) | 
 | 10 | n8n: CVE-2025-68613 | Red | Easy | CVE | 2026-11-28 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/n8n_CVE-2025-68613.md) | 
-| 11 | Shodan.io | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
-| 12 | Bolt | Purple | Easy | OSINT | 2026-11-30 | [View Note](url) | 
-| 13 | The Hacker Methodology | Red | Easy | Method | 2026-1201 | [View Note](./Walkthroughs/Miscellaneous/The_Hacker_Methodology.md) | 
+| 11 | Shodan.io | Purple | Easy | OSINT | 2026-11-30 | [View Note](./Walkthroughs/Miscellaneous/Shodan.io.md) | 
+| 12 | Bolt | Purple | Easy | OSINT | 2026-11-30 | [View Note](./Walkthroughs/Miscellaneous/Bolt.md) | 
+| 13 | The Hacker Methodology | Red | Easy | Method | 2026-1201 | [View Note](./Walkthroughs/Miscellaneous/The_Hacker_Methodology.md) |
 | 14 | CVE-2026-46300: Fragnesia | Red | Easy | Linux, LPE | 2026-12-01 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/CVE-2026-46300_Fragnesia.md) |
 | 15 | CVE-2026-42945: Nginx Rift | Red | Easy | Heap overflow, RCE | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/CVE-2026-42945_Nginx_Rift.md) | 
 | 16 | AD: BadSuccessor | Red | Medium | Active Directory | 2026-12-02 | [View Note](./Walkthroughs/PATH07_JR_PENETRATION_TESTER/MODULE09_Vulnerability_Knowledge/AD_BadSuccessor.md) | 
@@ -35,8 +35,10 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 22 | Metasploit: Post-Exploitation | Red | Medium | Metasploit | 2026-12-09 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Metasploit_Post-Exploitation.md) | 
 | 23 | Metasploit: Payload Generation | Red | Medium | Metasploit | 2026-12-10 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Metasploit_Payload_Generation.md) |
 | 24 | Exploitation and Weaponisation | Red | Easy | Weaponise | 2026-12-12 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Exploitation_and_Weaponisation.md) |
-| 25 | Shells & Listeners Fundamentals | Red | Medium | Shell | 2026-12-15 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Shells_&_Listeners_Fundamentals.md)
-| 26 | Shell Payload Generation & Delivery | Red | Medium | Shell | 2026-12-16 | [View Note]()
+| 25 | Shells & Listeners Fundamentals | Red | Medium | Shell | 2026-12-15 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Shells_&_Listeners_Fundamentals.md) |
+| 26 | Shell Payload Generation & Delivery | Red | Medium | Shell | 2026-12-16 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Shell_Payload_Generation_&_Delivery.md) |
+| 27 | 
+
 
 ## Completed Challenges Tracker
 
