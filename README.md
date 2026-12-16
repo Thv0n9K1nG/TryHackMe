@@ -36,6 +36,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 23 | Metasploit: Payload Generation | Red | Medium | Metasploit | 2026-12-10 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Metasploit_Payload_Generation.md) |
 | 24 | Exploitation and Weaponisation | Red | Easy | Weaponise | 2026-12-12 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Exploitation_and_Weaponisation.md) |
 | 25 | Shells & Listeners Fundamentals | Red | Medium | Shell | 2026-12-15 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Shells_&_Listeners_Fundamentals.md)
+| 26 | Shell Payload Generation & Delivery | Red | Medium | Shell | 2026-12-16 | [View Note]()
 
 ## Completed Challenges Tracker
 
@@ -46,6 +47,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 03 | Support | Red | Medium | LFI, Auth Bypass, Cmd injection | 2026-11-25 | [View Note](.Challenges\Support.md) | 
 | 04 | Checkmate | Red | Easy | Bruteforce | 2026-12-05 | [View Note](./Challenges/Checkmate.md) | 
 | 06 | Warzone 2 | Blue | Medium | | 
+| 07 | Olympus | Red | Medium | | 2026-12-16 | [View Note]()
 
 *(Status Legend: `Walkthrough` = Guided learning room | `Challenge` = CTF-style box)*
 
