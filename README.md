@@ -38,8 +38,8 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 25 | Shells & Listeners Fundamentals | Red | Medium | Shell | 2026-12-15 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Shells_&_Listeners_Fundamentals.md) |
 | 26 | Shell Payload Generation & Delivery | Red | Medium | Shell | 2026-12-16 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Metasploit_and_Exploitation/Shell_Payload_Generation_&_Delivery.md) |
 | 27 | Host-Server Configuration Reviews | Purple | Easy | GRC, PrivEsc | 2026-12-16 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Privilege_Escalation/Host-Server_Configuration_Reviews.md) |
-| 28 | Linux Privilege Escalation: Enumeration | Red | Easy | PrivEsc | 2026-12-17 | [View Note](./) |
-
+| 28 | Linux Privilege Escalation: Enumeration | Red | Easy | PrivEsc | 2026-12-17 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Privilege_Escalation/Linux_Privilege_Escalation_Enumeration.md) |
+| 29 | Linux Privilege Escalation: Basics | Red | Medium | PrivEsc | 2026-12-17 | [View Note](./) |
 
 ## Completed Challenges Tracker
 
