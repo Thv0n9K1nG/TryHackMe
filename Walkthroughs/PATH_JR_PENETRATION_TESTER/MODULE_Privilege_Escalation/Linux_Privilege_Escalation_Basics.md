@@ -416,4 +416,29 @@ Exploit this behavior as you've seen in the example scenario, to hijack the `PAT
 
 > THM{PATH-and-SUID-leadtoroot}
 
-## Task 5. 
+## Task 5. Privilege Escalation: Capabilities
+
+<img src="images/Linux_Privilege_Escalation_Basics_7.png" title="" alt="" width="816"/>
+
+> **Note:** Terminate the previous VM before starting the new VM in this task.
+
+Another method system administrators can use to elevate the privilege level of a process or binary is “capabilities”. Capabilities help manage privileges at a more granular level. For example, if the SOC analyst needs to use a tool that needs to initiate socket connections, a regular user would not be able to do that. If the system administrator does not want to give this user higher privileges, they can change the capabilities of the binary. As a result, the binary would get through its task without needing a higher-privileged user.
+The capabilities `man` page provides detailed information on its usage and options.
+
+You can use the `getcap` tool to list enabled capabilities.
+
+```shell-session
+john@capabilities-box:~$ getcap -r / 2>/dev/null
+/home/john/vim = cap_setuid+ep
+/usr/lib/x86_64-linux-gnu/gstreamer1.0/gstreamer-1.0/gst-ptp-helper = cap_net_bind_service,cap_net_admin+ep
+/usr/bin/gnome-keyring-daemon = cap_ipc_lock+ep
+/usr/bin/traceroute6.iputils = cap_net_raw+ep
+/usr/bin/ping = cap_net_raw+ep
+/usr/bin/mtr-packet = cap_net_raw+ep
+```
+
+The `cap_setuid+ep` capability allows a binary to change its user ID to any user (including root) with the capability immediately active when executed.
+
+When run as an unprivileged user, `getcap -r /` will generate a huge amount of errors, so it is good practice to redirect the error messages to `/dev/null`.
+
+Please note that neither Vim nor its copy has the SUID bit set. This privilege escalation vector is therefore not discoverable when enumerating files looking for SUID.
