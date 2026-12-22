@@ -40,7 +40,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 27 | Host-Server Configuration Reviews | Purple | Easy | GRC, PrivEsc | 2026-12-16 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Privilege_Escalation/Host-Server_Configuration_Reviews.md) |
 | 28 | Linux Privilege Escalation: Enumeration | Red | Easy | PrivEsc | 2026-12-17 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Privilege_Escalation/Linux_Privilege_Escalation_Enumeration.md) |
 | 29 | Linux Privilege Escalation: Basics | Red | Medium | PrivEsc | 2026-12-21 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Privilege_Escalation/Linux_Privilege_Escalation_Basics.md) |
-| 30 | Linux Privilege Escalation: Automation | Red | Medium | PrivEsc | 2026-12-21 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Privilege_Escalation/Linux_Privilege_Escalation_Automation.md) |
+| 30 | Linux Privilege Escalation: Automation | Red | Medium | PrivEsc | 2026-12-22 | [View Note](./Challenges/Jump.md) |
 
 ## Completed Challenges Tracker
 
@@ -50,8 +50,9 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 02 | Recruit | Red | Medium | Web Exploitation | 2026-11-19 | [View Note](./Challenges/Recruit.md) | 
 | 03 | Support | Red | Medium | LFI, Auth Bypass, Cmd injection | 2026-11-25 | [View Note](.Challenges\Support.md) | 
 | 04 | Checkmate | Red | Easy | Bruteforce | 2026-12-05 | [View Note](./Challenges/Checkmate.md) | 
-| 06 | Warzone 2 | Blue | Medium | | 
+| 06 | Warzone 2 | Blue | Medium | Forensics |  | [View Note](./) |
 | 07 | Olympus | Red | Medium | | - | [View Note]()
+| 08 | Jump | Red | Easy | PrivEsc | 2026-12-21 | [View Note](./)
 
 *(Status Legend: `Walkthrough` = Guided learning room | `Challenge` = CTF-style box)*
 
