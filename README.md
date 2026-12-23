@@ -52,7 +52,8 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 04 | Checkmate | Red | Easy | Bruteforce | 2026-12-05 | [View Note](./Challenges/Checkmate.md) | 
 | 06 | Warzone 2 | Blue | Medium | Forensics |  | [View Note](./) |
 | 07 | Olympus | Red | Medium | | - | [View Note]()
-| 08 | Jump | Red | Easy | PrivEsc | 2026-12-21 | [View Note](./)
+| 08 | Jump | Red | Easy | PrivEsc | 2026-12-21 | [View Note](./Challenges/Jump.md) |
+| 09 | Windows Jump | Red | Easy | PrivEsc | 2026-12-22 | [View Note](./) |
 
 *(Status Legend: `Walkthrough` = Guided learning room | `Challenge` = CTF-style box)*
 
