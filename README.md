@@ -41,6 +41,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 28 | Linux Privilege Escalation: Enumeration | Red | Easy | PrivEsc | 2026-12-17 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Privilege_Escalation/Linux_Privilege_Escalation_Enumeration.md) |
 | 29 | Linux Privilege Escalation: Basics | Red | Medium | PrivEsc | 2026-12-21 | [View Note](./Walkthroughs/PATH_JR_PENETRATION_TESTER/MODULE_Privilege_Escalation/Linux_Privilege_Escalation_Basics.md) |
 | 30 | Linux Privilege Escalation: Automation | Red | Medium | PrivEsc | 2026-12-22 | [View Note](./Challenges/Jump.md) |
+| 31 | Active Directory Basics | Info | Easy | AD | 2026-12-23 | [View Note](./) |
 
 ## Completed Challenges Tracker
 
@@ -53,7 +54,7 @@ This repository acts as my personal tracker for learning cybersecurity on **TryH
 | 06 | Warzone 2 | Blue | Medium | Forensics |  | [View Note](./) |
 | 07 | Olympus | Red | Medium | | - | [View Note]()
 | 08 | Jump | Red | Easy | PrivEsc | 2026-12-21 | [View Note](./Challenges/Jump.md) |
-| 09 | Windows Jump | Red | Easy | PrivEsc | 2026-12-22 | [View Note](./) |
+| 09 | Windows Jump | Red | Medium | PrivEsc | 2026-12-22 | [View Note](./Challenges/Windows_Jump.md) |
 
 *(Status Legend: `Walkthrough` = Guided learning room | `Challenge` = CTF-style box)*
 
