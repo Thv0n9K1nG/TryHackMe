@@ -161,4 +161,7 @@ Which group normally administers all computers and resources in a domain?
 
 What would be the name of the machine account associated with a machine named TOM-PC?
 
-> 
+> TOM-PC$
+
+## Task 4. Authentication Methods
+
